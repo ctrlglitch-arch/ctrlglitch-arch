@@ -16,8 +16,6 @@
 
 <br/>
 
-# <span style="color:#CB2957">KUSHAGRA</span> GARG
-
 ### `CSE STUDENT` · `BACKEND DEVELOPER` · `SECURITY` · `AI/ML`
 
 **Building systems. Breaking assumptions. Understanding what's underneath.**
